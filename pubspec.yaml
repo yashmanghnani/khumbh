@@ -1,0 +1,33 @@
+name: internal_farming
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  http: ^1.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  basic_packages:
+    path: /backup/Desktop/flutterProjects/basic_packages
+  flutter_lints: ^5.0.0
+  lottie: ^3.3.1
+  animate_do: ^4.2.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/lottie/
+    
+  #   - images/a_dot_ham.jpeg
